@@ -4,6 +4,14 @@ Comprehensive repository containing managerial, technical, financial, and operat
 
 ---
 
+## 🤝 Investor & Co-Partner Pitch Package (Ready for Funding Discussions)
+- **[KARAVADI_INVESTOR_PARTNER_PRESENTATION_GUIDE.md](KARAVADI_INVESTOR_PARTNER_PRESENTATION_GUIDE.md)**: Overview of deal structures, verified 3-year projections, and meeting guide.
+- **[`office_powerpoint_decks/Karavadi_Pure_Waters_Investor_Partner_Pitch_Deck.pptx`](office_powerpoint_decks/Karavadi_Pure_Waters_Investor_Partner_Pitch_Deck.pptx)**: **16-Slide Executive Investor Pitch Deck** with 6 embedded financial/market charts.
+- **[`office_excel_workbooks/Karavadi_Investor_Partner_Financial_Model.xlsx`](office_excel_workbooks/Karavadi_Investor_Partner_Financial_Model.xlsx)**: **7-Sheet Live Formula Financial Model** (CAPEX, Unit Economics, 3-Yr P&L, 36-Month Cash Flow, Interactive Partner Split Calculator, Sensitivity Stress Test).
+- **[`office_word_docs/Karavadi_Investor_Partner_Discussion_Memo.docx`](office_word_docs/Karavadi_Investor_Partner_Discussion_Memo.docx)**: **Investor Discussion Memo, Term Sheet Options & Tough Q&A Playbook**.
+
+---
+
 ## 📑 Complete Document Catalog (107 Separate Files)
 - **[DOCUMENT_CATALOG_107_FILES.md](DOCUMENT_CATALOG_107_FILES.md)**: **Directory Index of all 107 Dedicated Technical Files** across Hydrogeology, CAD Civil Layouts, Machinery SOPs, BIS Licensing, Laboratory QC, Financial Engineering, B2B Routes, and Asset Security.
 
